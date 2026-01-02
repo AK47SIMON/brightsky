@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Brightsky Printhouse - Printing Services in Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Kenyan Pattern Top Bar -->
+    <div class="kenyan-pattern-bar"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-print"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Brightsky</span>
+                    <span class="tagline">Printhouse</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="admin.html" class="admin-link"><i class="fas fa-cog"></i> Admin</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="tel:0791015868" class="phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0791015868</span>
+                </a>
+                <a href="https://wa.me/254791015868" class="whatsapp-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <p>Get in touch with Brightsky Printhouse for all your printing needs</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-cards-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h4>Phone</h4>
+                    <p>Call us for immediate assistance</p>
+                    <a href="tel:0791015868">0791015868</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h4>WhatsApp</h4>
+                    <p>Chat with us on WhatsApp</p>
+                    <a href="https://wa.me/254791015868" target="_blank">0791015868</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4>Email</h4>
+                    <p>Send us your inquiries</p>
+                    <a href="mailto:info@brightskyprinthouse.co.ke">info@brightskyprinthouse.co.ke</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h4>Location</h4>
+                    <p>Visit our shop</p>
+                    <span>Nairobi, Kenya</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="contact-main-section">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you within 2 hours</p>
+                    </div>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="0712345678" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company" placeholder="Your company">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service">Service Required *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Select a service</option>
+                                    <option value="business-cards">Business Cards</option>
+                                    <option value="flyers">Flyers & Brochures</option>
+                                    <option value="banners">Banners & Posters</option>
+                                    <option value="apparel">Custom Apparel</option>
+                                    <option value="packaging">Packaging</option>
+                                    <option value="invitations">Invitations</option>
+                                    <option value="vehicle-branding">Vehicle Branding</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="quantity">Quantity</label>
+                                <input type="number" id="quantity" name="quantity" placeholder="Number of items">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Describe your project, including specifications, paper type, size, and any special requirements..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="file" class="file-upload-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Upload Design (Optional)</span>
+                                <span class="file-hint">PDF, AI, PSD, JPG, PNG (Max 10MB)</span>
+                            </label>
+                            <input type="file" id="file" name="file" accept=".pdf,.ai,.psd,.jpg,.jpeg,.png" class="file-input">
+                            <div id="filePreview" class="file-preview"></div>
+                        </div>
+                        
+                        <div class="form-group full-width checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="whatsapp-update" name="whatsapp-update">
+                                <span class="checkmark"></span>
+                                <span>Send me updates via WhatsApp</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                    
+                    <div id="formSuccess" class="form-success-message">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting Brightsky Printhouse. We'll get back to you within 2 hours.</p>
+                        <a href="https://wa.me/254791015868?text=Hi%20Brightsky,%20I%20just%20sent%20a%20message%20through%20the%20website" class="btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Continue on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Map & Business Info -->
+                <div class="contact-sidebar">
+                    <div class="sidebar-section">
+                        <h3>Business Hours</h3>
+                        <ul class="hours-list">
+                            <li>
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">8:00 AM - 6:00 PM</span>
+                            </li>
+                            <li>
+                                <span class="day">Saturday</span>
+                                <span class="time">9:00 AM - 5:00 PM</span>
+                            </li>
+                            <li>
+                                <span class="day">Sunday</span>
+                                <span class="time">Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="sidebar-section">
+                        <h3>Quick Order via WhatsApp</h3>
+                        <p>The fastest way to order! Send us your requirements directly via WhatsApp and we'll confirm your order within minutes.</p>
+                        <a href="https://wa.me/254791015868?text=Hi%20Brightsky,%20I%20would%20like%20to%20place%20an%20order" class="btn-whatsapp-full" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Order via WhatsApp
+                        </a>
+                    </div>
+                    
+                    <div class="sidebar-section">
+                        <h3>Follow Us</h3>
+                        <p>Stay updated with our latest offers and projects on social media.</p>
+                        <div class="social-links-sidebar">
+                            <a href="https://facebook.com/brightskyprinthouse" target="_blank" class="social-link facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://instagram.com/brightskyprinthouse" target="_blank" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://twitter.com/brightskyke" target="_blank" class="social-link twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="https://tiktok.com/@brightskyprinthouse" target="_blank" class="social-link tiktok">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-section map-section">
+                        <h3>Our Location</h3>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Nairobi, Kenya</p>
+                            <a href="https://maps.google.com/?q=Nairobi,Kenya" target="_blank" class="btn-directions">
+                                <i class="fas fa-directions"></i>
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your typical turnaround time?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Turnaround times vary by project. Standard business cards and flyers are often ready within 1-2 days. Larger projects like banners and custom apparel typically take 3-5 days. Rush services are available for urgent orders at an additional cost.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer design services?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Our talented design team can help bring your ideas to life. We offer logo design, layout services, and can work from your rough concepts or brand guidelines. Design fees are separate from printing costs and vary based on complexity.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What file formats do you accept?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept PDF (preferred), AI, EPS, PSD, and high-resolution images (JPG/PNG). Files should be CMYK color mode, 300dpi resolution for print. Our team can also help convert your files if needed.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you deliver outside Nairobi?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We deliver throughout Kenya. Free delivery within Nairobi. For other areas, we use reliable courier services. Delivery times and costs vary by location. Contact us for a specific quote.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your return policy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer free revisions if there's an error on our part. Due to the custom nature of printing, we cannot accept returns on correctly printed items. We recommend ordering a sample proof for large orders before full production.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I pay for my order?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept M-Pesa, credit/debit cards, bank transfers, and cash for pickups. For new clients, we typically require 50% deposit before starting production, with the balance due before delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Prefer Speaking Directly?</h2>
+            <p>Our team is ready to assist you. Call us now or visit our shop in Nairobi.</p>
+            <div class="cta-buttons">
+                <a href="tel:0791015868" class="cta-call">
+                    <i class="fas fa-phone"></i>
+                    Call 0791015868
+                </a>
+                <a href="https://wa.me/254791015868" class="cta-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand-name">Brightsky</span>
+                        <span class="tagline">Printhouse</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Kenya's premier printing solutions provider. Quality, speed, and affordability rolled into one. Your vision, our print.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/brightskyprinthouse" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com/brightskyprinthouse" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/brightskyke" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://tiktok.com/@brightskyprinthouse" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="services.html">Business Cards</a></li>
+                    <li><a href="services.html">Flyers & Brochures</a></li>
+                    <li><a href="services.html">Banners & Posters</a></li>
+                    <li><a href="services.html">Custom Apparel</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone"></i><span>0791015868</span></li>
+                    <li><i class="fab fa-whatsapp"></i><span>0791015868</span></li>
+                    <li><i class="fas fa-envelope"></i><span>info@brightskyprinthouse.co.ke</span></li>
+                    <li><i class="fas fa-map-marker-alt"></i><span>Nairobi, Kenya</span></li>
+                </ul>
+                <div class="payment-methods">
+                    <span>Order via WhatsApp</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-whatsapp" title="WhatsApp"></i>
+                        <i class="fas fa-credit-card" title="Card Payments"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Brightsky Printhouse. All rights reserved.</p>
+            <p class="made-in-kenya">
+                <i class="fas fa-heart"></i>
+                Made with Pride in Kenya
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp">
+        <a href="https://wa.me/254791015868?text=Hi%20Brightsky,%20I%20need%20a%20quote%20for%20printing" target="_blank" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
